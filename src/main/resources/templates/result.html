@@ -1,0 +1,11 @@
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <link rel="stylesheet" type="text/css" href="/style.css">
+</head>
+<body>
+<h3>Your Added Alien is Below:</h3>
+<p th:text="${alien}">${alien}</p>
+<h3 th:text="'Welcome ' + ${alien.getaName()} + ' to the ' + ${course} + ' world!'"></h3>
+<a href="/" class="back-button">Back to Home</a>
+</body>
+</html>
